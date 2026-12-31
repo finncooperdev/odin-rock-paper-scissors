@@ -1,5 +1,4 @@
 // Logic to get computer choice
-// Write function to generate random number under 3
 function getComputerChoice() {
     let computerChoice = Math.floor(Math.random() * 3);
     if (computerChoice === 0) {
@@ -10,6 +9,10 @@ function getComputerChoice() {
         return "Scissors"
     }
 }
-console.log(getComputerChoice());
-// Write conditional to assign string to number
-// Test function works with console.log 
+
+// Logic to get human choice
+function getHumanChoice() {
+    let humanChoice = prompt("Choose Rock, Paper, or Scissors: ");
+    return humanChoice;
+}
+console.log(getHumanChoice());
